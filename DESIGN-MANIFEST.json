@@ -1,0 +1,312 @@
+{
+  "schema": "open-design.design-manifest.v1",
+  "title": "eff5a41d-45d6-4ca6-b731-daf2d9ad726a",
+  "entryFile": "index.html",
+  "sourceFiles": {
+    "all": [
+      "assets/difor-hero-static-4k.jpg",
+      "brand-spec.md",
+      "critique.json",
+      "difor-chiloe-home.html",
+      "functions/api/copiloto.ts",
+      "index.html",
+      "mqtsumpb-ChatGPT-Image-25-jun-2026_-01_35_43-p.m..png",
+      "mqtwqya9-descarga.png",
+      "mqtwvsac-ChatGPT-Image-25-jun-2026_-03_44_27-p.m..png",
+      "mqtwvsac-descarga.png",
+      "mqtx73kk-ChatGPT-Image-25-jun-2026_-03_53_31-p.m..png",
+      "mqu7tksj-drawing-2026-06-26T00-51-13-394Z.png",
+      "mqv27mx7-image.png",
+      "package-lock.json",
+      "package.json",
+      "postcss.config.js",
+      "public/_headers",
+      "public/_redirects",
+      "public/_worker.js",
+      "react.html",
+      "scripts/build-worker.mjs",
+      "src/App.tsx",
+      "src/cloudflare/copiloto-core.ts",
+      "src/cloudflare/worker.ts",
+      "src/components/AppErrorBoundary.tsx",
+      "src/components/BottomNav.tsx",
+      "src/components/CommandCenter.tsx",
+      "src/components/Copilot.tsx",
+      "src/components/DiforLogo.tsx",
+      "src/components/Hero3D.tsx",
+      "src/components/Icons.tsx",
+      "src/components/ViewCard.tsx",
+      "src/data/fallbackData.ts",
+      "src/index.css",
+      "src/main.tsx",
+      "src/modules/administracion/Administracion.tsx",
+      "src/modules/agenda/Agenda.tsx",
+      "src/modules/explorar-modelos/ExplorarModelos.tsx",
+      "src/modules/negocios/Negocios.tsx",
+      "src/modules/prospectos/Prospectos.tsx",
+      "src/modules/resumen-dia/ResumenDia.tsx",
+      "src/modules/showroom/Showroom.tsx",
+      "src/services/googleSheets/sheetsClient.ts",
+      "src/services/googleSheets/sheetsConfig.ts",
+      "src/services/googleSheets/sheetsTypes.ts",
+      "src/vite-env.d.ts",
+      "tailwind.config.ts",
+      "tsconfig.json",
+      "tsconfig.node.json",
+      "vite-server.err.log",
+      "vite-server.log",
+      "vite.config.ts"
+    ],
+    "html": [
+      "difor-chiloe-home.html",
+      "index.html",
+      "react.html"
+    ],
+    "css": [
+      "src/index.css"
+    ],
+    "scriptsAndComponents": [
+      "functions/api/copiloto.ts",
+      "postcss.config.js",
+      "public/_worker.js",
+      "scripts/build-worker.mjs",
+      "src/App.tsx",
+      "src/cloudflare/copiloto-core.ts",
+      "src/cloudflare/worker.ts",
+      "src/components/AppErrorBoundary.tsx",
+      "src/components/BottomNav.tsx",
+      "src/components/CommandCenter.tsx",
+      "src/components/Copilot.tsx",
+      "src/components/DiforLogo.tsx",
+      "src/components/Hero3D.tsx",
+      "src/components/Icons.tsx",
+      "src/components/ViewCard.tsx",
+      "src/data/fallbackData.ts",
+      "src/main.tsx",
+      "src/modules/administracion/Administracion.tsx",
+      "src/modules/agenda/Agenda.tsx",
+      "src/modules/explorar-modelos/ExplorarModelos.tsx",
+      "src/modules/negocios/Negocios.tsx",
+      "src/modules/prospectos/Prospectos.tsx",
+      "src/modules/resumen-dia/ResumenDia.tsx",
+      "src/modules/showroom/Showroom.tsx",
+      "src/services/googleSheets/sheetsClient.ts",
+      "src/services/googleSheets/sheetsConfig.ts",
+      "src/services/googleSheets/sheetsTypes.ts",
+      "src/vite-env.d.ts",
+      "tailwind.config.ts",
+      "vite.config.ts"
+    ],
+    "assets": [
+      "assets/difor-hero-static-4k.jpg",
+      "brand-spec.md",
+      "critique.json",
+      "mqtsumpb-ChatGPT-Image-25-jun-2026_-01_35_43-p.m..png",
+      "mqtwqya9-descarga.png",
+      "mqtwvsac-ChatGPT-Image-25-jun-2026_-03_44_27-p.m..png",
+      "mqtwvsac-descarga.png",
+      "mqtx73kk-ChatGPT-Image-25-jun-2026_-03_53_31-p.m..png",
+      "mqu7tksj-drawing-2026-06-26T00-51-13-394Z.png",
+      "mqv27mx7-image.png",
+      "package-lock.json",
+      "package.json",
+      "public/_headers",
+      "public/_redirects",
+      "tsconfig.json",
+      "tsconfig.node.json",
+      "vite-server.err.log",
+      "vite-server.log"
+    ]
+  },
+  "screens": [
+    {
+      "file": "difor-chiloe-home.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    },
+    {
+      "file": "index.html",
+      "role": "launcher-overview",
+      "implementationNote": "Use this as the navigation/overview entry only; implement each linked screen file as its own route/surface."
+    },
+    {
+      "file": "react.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    }
+  ],
+  "screenFilePolicy": {
+    "mode": "screen-file-first",
+    "entryFileRole": "launcher-overview",
+    "rules": [
+      "Each distinct user-facing screen or surface must be delivered and implemented as its own file/route.",
+      "If a landing page is present or requested, keep it in landing.html and do not merge it into the product app screen.",
+      "When multiple HTML screens exist, index.html is a launcher/overview only; it must not be treated as the combined final UI.",
+      "Keep product app screens, landing pages, platform screens, and OS widget surfaces separate in production code."
+    ]
+  },
+  "appModules": [
+    "Identify domain-specific in-app modules from the exported UI; do not reduce them to generic cards.",
+    "For each major module, implement purpose, default/loading/empty/error/success states, and responsive behavior.",
+    "Keep app modules separate from OS home-screen widgets in the production component model."
+  ],
+  "osWidgets": [
+    "If the export includes home-screen, lock-screen, Live Activity, tablet glance, or Android widget surfaces, implement them as platform quick-access surfaces outside the app UI.",
+    "If none are present, do not invent OS widgets unless the product requirements request them."
+  ],
+  "landingPage": {
+    "detection": "Inspect files and screen names for a marketing/landing page surface. If present, keep it separate from product app screens.",
+    "requiredSections": [
+      "hero",
+      "value props",
+      "product proof/screenshots",
+      "feature proof",
+      "CTA"
+    ]
+  },
+  "tokens": {
+    "source": [
+      "src/index.css"
+    ],
+    "required": [
+      "background",
+      "surface",
+      "foreground",
+      "muted text",
+      "border",
+      "accent",
+      "radius",
+      "shadow",
+      "spacing",
+      "type scale",
+      "motion"
+    ],
+    "note": "Extract/freeze tokens before framework implementation so coding tools do not substitute default theme colors or typography."
+  },
+  "interactions": {
+    "source": [
+      "functions/api/copiloto.ts",
+      "postcss.config.js",
+      "public/_worker.js",
+      "scripts/build-worker.mjs",
+      "src/App.tsx",
+      "src/cloudflare/copiloto-core.ts",
+      "src/cloudflare/worker.ts",
+      "src/components/AppErrorBoundary.tsx",
+      "src/components/BottomNav.tsx",
+      "src/components/CommandCenter.tsx",
+      "src/components/Copilot.tsx",
+      "src/components/DiforLogo.tsx",
+      "src/components/Hero3D.tsx",
+      "src/components/Icons.tsx",
+      "src/components/ViewCard.tsx",
+      "src/data/fallbackData.ts",
+      "src/main.tsx",
+      "src/modules/administracion/Administracion.tsx",
+      "src/modules/agenda/Agenda.tsx",
+      "src/modules/explorar-modelos/ExplorarModelos.tsx",
+      "src/modules/negocios/Negocios.tsx",
+      "src/modules/prospectos/Prospectos.tsx",
+      "src/modules/resumen-dia/ResumenDia.tsx",
+      "src/modules/showroom/Showroom.tsx",
+      "src/services/googleSheets/sheetsClient.ts",
+      "src/services/googleSheets/sheetsConfig.ts",
+      "src/services/googleSheets/sheetsTypes.ts",
+      "src/vite-env.d.ts",
+      "tailwind.config.ts",
+      "vite.config.ts"
+    ],
+    "requiredStates": [
+      "default",
+      "hover",
+      "focus",
+      "active",
+      "disabled",
+      "loading",
+      "empty",
+      "error",
+      "success"
+    ],
+    "requiredBehaviors": [
+      "forms/validation where present",
+      "tabs/filters where present",
+      "dialogs/sheets/drawers where present",
+      "copy/generate/share actions where present",
+      "player or quick controls where present"
+    ],
+    "note": "If the prototype is static, derive missing behavior from visible controls and document it before coding."
+  },
+  "responsiveViewports": [
+    {
+      "name": "mobile-compact",
+      "width": 360,
+      "height": 800,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-standard",
+      "width": 390,
+      "height": 844,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-large",
+      "width": 430,
+      "height": 932,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "foldable-small-tablet",
+      "width": 600,
+      "height": 960,
+      "category": "foldable-tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-portrait",
+      "width": 820,
+      "height": 1180,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-landscape",
+      "width": 1024,
+      "height": 768,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "laptop",
+      "width": 1366,
+      "height": 768,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "wide",
+      "width": 1920,
+      "height": 1080,
+      "category": "wide",
+      "mustAvoidHorizontalScroll": true
+    }
+  ],
+  "implementationChecklist": [
+    "Open entryFile first and map screens, modules, tokens, and interactions.",
+    "Extract tokens before writing framework components.",
+    "Implement app-specific modules with real states instead of generic card grids.",
+    "Preserve or rebuild JS interactions for meaningful UX actions.",
+    "Validate screenshots at desktop/tablet/mobile viewports with no horizontal overflow.",
+    "Keep landing pages, in-app modules, and OS widgets as separate implementation surfaces."
+  ]
+}
